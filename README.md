@@ -66,6 +66,7 @@ rnaseq-expresion-genica/
 
 - José Alan Polanco Fierro – [@drjoepolanco-creator](https://github.com/drjoepolanco-creator)
 - Alejandra Villarreal – [@alejandraNvillarreal](https://github.com/alejandraNvillarreal)
+- Dan Absai Vázquez Bravo – [@DanA-VB](https://github.com/DanA-VB)
 
 ## 📄 Licencia
 
